@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme 2: Responsible AI and Critical Thinking with AI Outputs | AI Training for RHB Group | D Action Consultancy</title>
+<meta name="description" content="Programme 2 of 3 for RHB Group (draft for discussion): Responsible AI and Critical Thinking with AI Outputs. 1 day, 4 modules, customised to participants' departments, with pre- and post-assessment. HRDC claimable.">
+<meta name="theme-color" content="#0f4a33">
+<link rel="icon" href="assets/dac-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+
+<style>
+:root{
+  --green:#0f4a33;
+  --green-2:#16613f;
+  --green-soft:#e9f3ee;
+  --orange:#e8792f;
+  --orange-2:#c95f17;
+  --orange-soft:#fdf0e6;
+  --ink:#14211b;
+  --muted:#58665f;
+  --line:#dfe6e2;
+  --bg:#ffffff;
+  --bg-2:#f6f8f6;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(15,74,51,.06),0 10px 30px rgba(15,74,51,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-2)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--orange);flex:none}
+.sec{padding:80px 0}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-2)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.nav .logo img{height:40px;width:auto}
+.nav-right{display:flex;align-items:center;gap:12px}
+.nav-links{display:flex;gap:22px;font-size:14px;font-weight:600}
+.nav-links a{text-decoration:none;color:var(--muted)}
+.nav-links a:hover{color:var(--green)}
+.draft-pill{font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--orange-soft);color:var(--orange-2);white-space:nowrap}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+/* programme hero */
+.phero{background:radial-gradient(900px 500px at 85% 10%,rgba(232,121,47,.22),transparent 60%),linear-gradient(160deg,#0b3a28 0%,#0f4a33 55%,#145a3e 100%);color:#fff;overflow:hidden}
+.phero .wrap{padding-top:40px;padding-bottom:64px}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;text-decoration:none;color:#fff;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);transition:background .15s}
+.back:hover{background:rgba(255,255,255,.18)}
+.back svg{width:16px;height:16px}
+.phero .eyebrow{color:#ffb27a;margin-top:32px}
+.phero .eyebrow::before{background:#ffb27a}
+.phero h1{font-size:clamp(32px,4.8vw,56px);font-weight:800;margin:16px 0 22px;max-width:900px}
+.pfacts{display:flex;flex-wrap:wrap;gap:10px}
+.pfacts span{font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
+.pfacts span.hot{background:var(--orange);border-color:var(--orange)}
+.aud{margin-top:22px;font-size:18px;color:rgba(255,255,255,.88);max-width:760px;padding-left:14px;border-left:3px solid var(--orange)}
+.aud b{color:#fff}
+.jump{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:30px;font-size:14px;font-weight:700}
+.jump a{color:#ffb27a;text-decoration:none}
+.jump a:hover{text-decoration:underline}
+.hero-note{margin-top:22px;font-size:13px;color:rgba(255,255,255,.6)}
+
+/* overview */
+.ov-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+.ov-p{color:var(--muted);margin-top:16px;font-size:18px}
+.ov-p b{color:var(--ink)}
+.notgen{margin-top:22px;display:flex;gap:14px;align-items:flex-start;background:var(--orange-soft);border-radius:14px;padding:16px 18px;font-size:15.5px}
+.notgen b{color:var(--orange-2)}
+.notgen svg{flex:none;width:22px;height:22px;color:var(--orange-2);margin-top:2px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.ddl{margin:16px 0 0;display:grid;gap:10px}
+.ddl div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:15px}
+.ddl div:last-child{border-bottom:0;padding-bottom:0}
+.ddl dt{font-weight:700}
+.ddl dd{margin:0;color:var(--muted)}
+
+/* objectives & outcomes */
+.alt{background:var(--bg-2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lcard h3{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.lcard h3 .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--green-soft);color:var(--green)}
+.lcard h3 .ic svg{width:22px;height:22px}
+.lcard.o h3 .ic{background:var(--orange-soft);color:var(--orange-2)}
+.ticks{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ticks li{position:relative;padding-left:30px;color:var(--muted);font-size:16px}
+.ticks li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round' d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/11px no-repeat}
+.lcard.o .ticks li::before{background-color:var(--orange)}
+
+/* participants & methodology */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.lcard p{color:var(--muted);font-size:16px}
+.aflow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.aflow div{border-radius:14px;padding:14px;background:var(--bg-2);border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.aflow div b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.aflow div:first-child,.aflow div:last-child{background:var(--green);border-color:var(--green);color:rgba(255,255,255,.8)}
+.aflow div:first-child b,.aflow div:last-child b{color:#ffb27a}
+
+/* outline */
+.day{margin-top:36px}
+.day:first-of-type{margin-top:0}
+.day-h{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.day-h .dn{flex:none;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--green);padding:7px 14px;border-radius:999px}
+.day-h h3{font-size:21px}
+.mods{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mod{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:20px 22px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.mod:hover{border-color:var(--orange);box-shadow:0 10px 26px rgba(232,121,47,.12);transform:translateY(-2px)}
+.mod-h{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.mod .mn{flex:none;width:46px;height:46px;border-radius:12px;background:var(--green-soft);color:var(--green);font-weight:800;display:grid;place-items:center}
+.mod-h small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
+.mod-h strong{display:block;font-size:18px;line-height:1.3}
+.mod ul{margin:0;padding-left:20px;color:var(--muted);font-size:15.5px}
+.mod li{margin:5px 0}
+.mod li.as{list-style:none;margin-left:-20px;background:var(--orange-soft);color:var(--ink);border-radius:10px;padding:8px 12px;font-weight:600;font-size:14.5px}
+.mod li.as b{color:var(--orange-2)}
+.mod.bk{border-color:#f1c7a6}
+.mod.bk .mn{background:var(--orange);color:#fff}
+.honest{margin-top:22px;display:flex;gap:14px;align-items:flex-start;background:var(--orange-soft);border:1px solid #f1dccb;border-radius:14px;padding:16px 18px;font-size:15.5px;color:var(--ink)}
+.honest svg{flex:none;width:22px;height:22px;color:var(--orange-2);margin-top:2px}
+
+/* other programmes */
+.others{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.oth{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.oth:hover{transform:translateY(-3px);border-color:var(--orange)}
+.oth small{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-2)}
+.oth strong{font-size:18px;line-height:1.3}
+.oth span{font-size:14px;font-weight:600;color:var(--muted)}
+.oth em{font-style:normal;font-weight:700;color:var(--green);font-size:15px;margin-top:6px}
+.backrow{margin-top:28px;text-align:center}
+.btn-outline{border-color:var(--green);color:var(--green)}
+.btn-outline:hover{background:var(--green);color:#fff}
+
+/* cta */
+.cta{background:radial-gradient(700px 400px at 90% 0%,rgba(232,121,47,.25),transparent 60%),var(--green);color:#fff;text-align:center}
+.cta h2{max-width:760px;margin:0 auto 16px}
+.cta p{color:rgba(255,255,255,.8);max-width:640px;margin:0 auto;font-size:18px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cta .hero-cta{justify-content:center}
+.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;margin-top:36px;font-weight:600}
+.contact a{text-decoration:none;display:inline-flex;gap:8px;align-items:center;color:rgba(255,255,255,.9)}
+.contact a:hover{color:#ffb27a}
+.contact svg{width:18px;height:18px}
+footer{background:#0b3a28;color:rgba(255,255,255,.6);font-size:14px;padding:28px 0}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .flogo{background:#fff;border-radius:12px;padding:8px 14px;display:inline-flex}
+footer .flogo img{height:38px;width:auto}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}*{scroll-behavior:auto}}
+
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+@media (max-width:1060px){.nav-links{display:none}}
+@media (max-width:960px){
+  .ov-grid,.two,.mods{grid-template-columns:1fr}
+  .ov-grid{gap:32px}
+}
+@media (max-width:640px){
+  .sec{padding:60px 0}
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .phero .wrap{padding-top:28px;padding-bottom:48px}
+  .hero-cta .btn{flex:1 1 100%}
+  .others,.aflow{grid-template-columns:1fr}
+  .card{padding:22px 18px}
+  .mod{padding:18px 16px}
+  .mod .mn{width:40px;height:40px}
+  .mod-h strong{font-size:16.5px}
+  .day-h{flex-wrap:wrap;gap:8px 12px}
+  .day-h h3{font-size:18px}
+  .ddl div{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.420 9.420 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.46A11.27 11.27 0 0 0 12.04.72C5.79.72.69 5.8.69 12.06c0 2 .52 3.95 1.52 5.67L.6 23.28l5.68-1.49a11.3 11.3 0 0 0 5.76 1.47h.01c6.25 0 11.34-5.09 11.35-11.35 0-3.03-1.18-5.88-3.33-8.03z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm-1 1 9 7 9-7"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6-6 6 6 6"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></g></symbol>
+  <symbol id="i-flow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="6" rx="1.5"/><rect x="14" y="15" width="7" height="6" rx="1.5"/><path d="M6.5 9v4a2 2 0 0 0 2 2H14"/></g></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></g></symbol>
+</svg>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="D Action Consultancy - back to all programmes"><img src="assets/dac-logo.png" alt="DAC — Firing Up Growth"></a>
+    <div class="nav-links">
+      <a href="index.html#custom">Our approach</a>
+      <a href="index.html#programmes">All programmes</a>
+      <a href="index.html#effectiveness">Assessment</a>
+      <a href="index.html#trainer">Trainer</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <span class="draft-pill">Draft for discussion</span>
+      <a class="btn btn-primary" href="https://wa.me/60184043913" target="_blank" rel="noopener">Enquire now</a>
+    </div>
+  </div>
+</nav>
+
+<header class="phero" id="top">
+  <div class="wrap">
+    <a class="back" href="index.html"><svg aria-hidden="true"><use href="#i-back"/></svg>Back to all programmes</a>
+    <span class="eyebrow">Programme 2 of 3 · Proposal for RHB Academy · Q1 2027</span>
+    <h1>Responsible AI and Critical Thinking with AI Outputs</h1>
+    <div class="pfacts">
+      <span class="hot">1 day</span><span>4 modules</span><span>7 training hours per day</span><span>HRDC claimable</span><span>Pre- &amp; post-assessment</span>
+    </div>
+    <p class="aud"><b>For:</b> RHB staff across departments who use AI tools or work with AI outputs. Customised to participants' own departments, not a generic programme.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#overview">Overview</a><a href="#objectives">Objectives &amp; outcomes</a><a href="#participants">Participants &amp; methodology</a><a href="#outline">Course outline</a><a href="#delivery">Delivery details</a>
+    </nav>
+    <p class="hero-note">Proposal for RHB Academy - draft for discussion.</p>
+  </div>
+</header>
+
+<section class="sec" id="overview">
+  <div class="wrap ov-grid">
+    <div>
+      <span class="eyebrow">Programme overview</span>
+      <h2 style="margin-top:14px">Responsible, critical use of AI outputs</h2>
+      <p class="ov-p">This <b>1-day programme (4 modules)</b> builds responsible and critical use of AI outputs. Participants learn how generative AI works and why it can sound right while being wrong, apply responsible AI principles mapped to <b>RHB's AI policy and BNM expectations</b>, and practise verifying AI outputs before they are used.</p>
+      <div class="notgen"><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>NOT a generic programme.</b> As with all three programmes, examples and scenarios are customised to participants' own departments.</span></div>
+    </div>
+    <div class="card">
+      <h3>At a glance</h3>
+      <dl class="ddl">
+        <div><dt>Duration</dt><dd>1 day</dd></div>
+        <div><dt>Modules</dt><dd>4</dd></div>
+        <div><dt>Focus</dt><dd>Responsible AI principles, PDPA, verifying AI outputs, human in the loop</dd></div>
+        <div><dt>Assessment</dt><dd>Opens with a pre-assessment, closes with a post-assessment</dd></div>
+        <div><dt>HRDC</dt><dd>Claimable under the employer levy</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="objectives">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Objectives &amp; outcomes</span>
+      <h2 style="margin-top:14px">What participants learn, and what they leave with</h2>
+    </div>
+    <div class="two">
+      <div class="card lcard">
+        <h3><span class="ic"><svg aria-hidden="true"><use href="#i-target"/></svg></span>Learning objectives</h3>
+        <ul class="ticks">
+          <li>Understand how generative AI works and why it can produce hallucinations and bias.</li>
+          <li>Apply responsible AI principles (fairness, transparency, accountability, privacy and PDPA) in line with RHB's AI policy and BNM expectations.</li>
+          <li>Verify AI outputs for sources, facts, numbers, logic and tone.</li>
+          <li>Decide when AI can draft and when a human must decide, and how to escalate.</li>
+        </ul>
+      </div>
+      <div class="card lcard o">
+        <h3><span class="ic"><svg aria-hidden="true"><use href="#i-star"/></svg></span>Learning outcomes</h3>
+        <ul class="ticks">
+          <li>Participants know what must never go into a prompt.</li>
+          <li>Participants apply a verify framework to spot errors in flawed banking scenarios.</li>
+          <li>Each participant leaves with a personal responsible-use checklist.</li>
+          <li>Measured improvement in knowledge transfer: pre-assessment baseline compared with the post-assessment.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="participants">
+  <div class="wrap two">
+    <div class="card lcard">
+      <h3><span class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></span>Recommended participants</h3>
+      <p>RHB staff across departments (for example HR, operations, sales, risk, compliance and branch staff) who use AI tools or work with AI outputs.</p>
+      <div class="chips"><span>HR</span><span>Operations</span><span>Sales</span><span>Risk</span><span>Compliance</span><span>Branch staff</span></div>
+    </div>
+    <div class="card lcard o">
+      <h3><span class="ic"><svg aria-hidden="true"><use href="#i-flow"/></svg></span>Methodology</h3>
+      <p>Live demonstrations of hallucinations and bias, a spot-the-error lab using flawed banking scenarios, case studies and discussion. Examples and scenarios are customised to participants' own departments. Opens with a pre-assessment and closes with a post-assessment.</p>
+      <div class="aflow">
+        <div><b>Pre-assessment</b>Baseline at the start of Module 1</div>
+        <div><b>Department-customised</b>Scenarios from participants' own departments</div>
+        <div><b>Post-assessment</b>Measured again at the end of Module 4</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="outline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Course outline</span>
+      <h2 style="margin-top:14px">One day, four modules</h2>
+      <p>Examples and scenarios are prepared from participants' own departments.</p>
+    </div>
+
+    <div class="day">
+      <div class="day-h"><span class="dn">Day 1</span><h3>Responsible AI &amp; Critical Thinking with AI Outputs</h3></div>
+      <div class="mods">
+        <article class="mod bk">
+          <div class="mod-h"><span class="mn">M1</span><div><small>Module 1 · Opens with pre-assessment</small><strong>Introduction to AI</strong></div></div>
+          <ul>
+            <li class="as"><b>Pre-assessment:</b> starts with the pre-assessment to set each participant's baseline</li>
+            <li>How generative AI works</li>
+            <li>Why it can sound right while being wrong</li>
+            <li>Live demos of hallucinations and bias</li>
+          </ul>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><span class="mn">M2</span><div><small>Module 2</small><strong>Responsible AI Principles</strong></div></div>
+          <ul>
+            <li>Fairness, transparency, accountability, privacy and PDPA</li>
+            <li>Mapped to RHB's AI policy and BNM expectations</li>
+            <li>What must never go into a prompt</li>
+          </ul>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><span class="mn">M3</span><div><small>Module 3</small><strong>Critical Review of AI Outputs</strong></div></div>
+          <ul>
+            <li>A verify framework for sources, facts, numbers, logic and tone</li>
+            <li>Spot-the-error lab using flawed banking scenarios</li>
+          </ul>
+        </article>
+        <article class="mod bk">
+          <div class="mod-h"><span class="mn">M4</span><div><small>Module 4 · Closes with post-assessment</small><strong>Human in the Loop</strong></div></div>
+          <ul>
+            <li>When AI can draft and when a human must decide, and how to escalate</li>
+            <li>Case studies</li>
+            <li>A personal responsible-use checklist</li>
+            <li class="as"><b>Post-assessment:</b> closes with the post-assessment to measure knowledge transfer against the pre-assessment</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="delivery">
+  <div class="wrap two">
+    <div class="card">
+      <h3>Delivery details</h3>
+      <dl class="ddl">
+        <div><dt>Format</dt><dd>In person at RHB premises or virtual (live, instructor-led)</dd></div>
+        <div><dt>Duration</dt><dd>1 day, 4 modules</dd></div>
+        <div><dt>Hours</dt><dd>7 training hours per day (timing to confirm)</dd></div>
+        <div><dt>When</dt><dd>Q1 2027</dd></div>
+        <div><dt>HRDC</dt><dd>Claimable under the employer levy</dd></div>
+        <div><dt>Assessment</dt><dd>Pre- and post-assessment, with a summary effectiveness report to RHB Academy after every run</dd></div>
+        <div><dt>Trainer</dt><dd>David Hooi, D Action Consultancy</dd></div>
+      </dl>
+    </div>
+    <div>
+      <span class="eyebrow">Other programmes</span>
+      <h2 style="margin:14px 0 24px;font-size:clamp(24px,2.8vw,32px)">Continue the pathway</h2>
+      <div class="others">
+        <a class="oth" href="programme-1.html"><small>Programme 1</small><strong>Smart Prompting with Microsoft Copilot</strong><span>2 days · 8 modules</span><em>View outline →</em></a>
+        <a class="oth" href="programme-3.html"><small>Programme 3</small><strong>Building AI Agents with Copilot Studio</strong><span>2 days · 8 modules</span><em>View outline →</em></a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap backrow">
+    <a class="btn btn-outline" href="index.html"><svg aria-hidden="true"><use href="#i-back"/></svg>Back to all programmes</a>
+  </div>
+</section>
+
+<section class="sec cta" id="contact">
+  <div class="wrap">
+    <h2>Let's tailor Programme 2 to RHB's departments</h2>
+    <p>We would welcome a short call to confirm participant numbers, departments, dates and delivery format, and to receive RHB's AI Policy so Programme 2 can reference it directly. HRDC claimable.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://wa.me/60184043913" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp +60 18-404 3913</a>
+      <!-- change CONTACT_EMAIL in the script -->
+      <a class="btn btn-ghost" href="mailto:david@daction.co" data-email-href><svg><use href="#i-mail"/></svg><span data-email-text>david@daction.co</span></a>
+    </div>
+    <div class="contact">
+      <a href="index.html"><svg><use href="#i-back"/></svg>Back to all programmes</a>
+      <a href="https://www.davidhooi.com" target="_blank" rel="noopener"><svg><use href="#i-web"/></svg>www.davidhooi.com</a>
+    </div>
+    <p style="margin-top:28px;font-size:13px;color:rgba(255,255,255,.55)">Proposal for RHB Academy - draft for discussion. Microsoft Copilot, Copilot Studio, Excel, Power BI and SharePoint are trademarks of Microsoft. RHB Group and RHB Academy names are used for identification only. This page is not published, approved or endorsed by RHB Group or Microsoft.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span class="flogo"><img src="assets/dac-logo.png" alt="DAC — Firing Up Growth"></span><span>© 2026 D Action Consultancy &amp; Services Sdn Bhd (202501060150)</span></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/60184043913" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>document.documentElement.classList.add("js");</script>
+<!-- change CONTACT_EMAIL in the script -->
+<script>
+/* Contact email: change it here. It fills every element with data-email-href (mailto link)
+   and data-email-text (visible text). Also update the static fallback in the HTML for
+   visitors with JavaScript disabled. */
+const CONTACT_EMAIL = "david@daction.co";
+document.querySelectorAll("[data-email-href]").forEach(function(a){a.setAttribute("href","mailto:"+CONTACT_EMAIL)});
+document.querySelectorAll("[data-email-text]").forEach(function(s){s.textContent=CONTACT_EMAIL});
+
+(function(){
+  /* scroll reveal */
+  var els=document.querySelectorAll(".sec-head,.card,.mod,.oth,.cta h2");
+  els.forEach(function(e,i){e.classList.add("reveal");e.style.transitionDelay=((i%2)*80)+"ms"});
+  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.08});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add("in")})}
+})();
+</script>
+</body>
+</html>
